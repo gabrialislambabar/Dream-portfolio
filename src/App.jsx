@@ -1,5 +1,6 @@
 import { useTheme } from './hooks/useTheme';
-import Navigation from './components/Navigation/Navigation';
+import SectionNav from './components/SectionNav/SectionNav';
+import ThemeToggle from './components/ThemeToggle/ThemeToggle';
 import Masthead from './components/Masthead/Masthead';
 import About from './components/About/About';
 import Education from './components/Education/Education';
@@ -19,7 +20,11 @@ export default function App() {
         Skip to content
       </a>
 
-      <Navigation theme={theme} onToggleTheme={toggle} />
+      <SectionNav />
+
+      <div className="theme-dock">
+        <ThemeToggle theme={theme} onToggle={toggle} />
+      </div>
 
       <main id="main" tabIndex={-1}>
         <Masthead />

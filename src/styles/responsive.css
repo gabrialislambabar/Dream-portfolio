@@ -6,16 +6,31 @@
 @media (max-width: 1200px) {
   :root {
     --gutter: clamp(1.25rem, 3.6vw, 3rem);
+    --page-inset: calc(var(--gutter) + 2.5rem);
+  }
+}
+
+/* On laptops (where a mouse can hover the rail open) the page pulls in
+   symmetrically far enough that the opened panel only covers margin,
+   never copy. Tablets and touch screens keep the tighter gutter,
+   because there the panel opens only on an explicit tap. */
+@media (hover: hover) and (min-width: 1024px) {
+  :root {
+    --page-inset: clamp(12.5rem, 17.5vw, 15rem);
   }
 }
 
 @media (max-width: 900px) {
-  :root {
-    --nav-h: 3.25rem;
-  }
-
   .section {
     padding-block: clamp(3.5rem, 7vw, 5rem);
+  }
+}
+
+/* Below the rail breakpoint there is no side navigator, so content goes
+   back to a normal, professionally tight gutter. */
+@media (max-width: 700px) {
+  :root {
+    --page-inset: 1.25rem;
   }
 }
 

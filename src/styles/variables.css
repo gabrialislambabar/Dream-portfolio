@@ -26,13 +26,15 @@
   /* Rhythm */
   --container: 1480px;
   --gutter: clamp(1.25rem, 4.2vw, 4.5rem);
+  /* Horizontal page inset. The rail only exists on desktop/laptop, so
+     only those widths reserve space for it. */
+  --page-inset: calc(var(--gutter) + 2.25rem);
   --section-y: clamp(4.5rem, 8vw, 8.5rem);
   --section-y-sm: clamp(3rem, 5vw, 5rem);
   --stack-sm: 0.75rem;
   --stack-md: 1.5rem;
   --stack-lg: clamp(2rem, 3.4vw, 3.25rem);
   --measure: 42rem;
-  --nav-h: 3.75rem;
 
   /* Lines and surfaces */
   --hairline: 1px;
@@ -114,6 +116,15 @@
 
   /* Giant footer wordmark. */
   --wordmark: #2a2520;
+
+  /* Fixed section navigator (a dark capsule in both themes). */
+  --nav-surface: rgb(30 26 22 / 82%);
+  --nav-border: rgb(201 165 137 / 26%);
+  --nav-text: #cfc6b8;
+  --nav-text-strong: #f7f1e7;
+  --nav-highlight: rgb(201 165 137 / 18%);
+  --nav-highlight-border: rgb(201 165 137 / 34%);
+  --nav-focus: #f2dcc2;
 }
 
 :root[data-theme='dark'] {
@@ -161,6 +172,14 @@
   --page-glow: rgb(62 48 37 / 43%);
 
   --wordmark: #ded9d1;
+
+  --nav-surface: rgb(18 16 14 / 72%);
+  --nav-border: rgb(201 165 137 / 18%);
+  --nav-text: #b8afa2;
+  --nav-text-strong: #f3eee4;
+  --nav-highlight: rgb(201 165 137 / 12%);
+  --nav-highlight-border: rgb(201 165 137 / 24%);
+  --nav-focus: #e9cbab;
 
   --tone-sand-a: #2b2419;
   --tone-sand-b: #1b1712;

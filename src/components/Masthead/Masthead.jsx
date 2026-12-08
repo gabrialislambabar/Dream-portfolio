@@ -4,7 +4,7 @@ import './Masthead.css';
 
 export default function Masthead() {
   return (
-    <section className="masthead" aria-labelledby="masthead-name">
+    <section className="masthead" id="intro" aria-labelledby="masthead-name">
       <div className="container">
         <Reveal as="h1" className="masthead__name" id="masthead-name" distance={26}>
           <span className="masthead__line">Muaz</span>

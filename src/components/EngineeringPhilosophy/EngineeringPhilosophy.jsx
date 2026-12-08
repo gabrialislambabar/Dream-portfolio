@@ -4,7 +4,7 @@ import './EngineeringPhilosophy.css';
 
 export default function EngineeringPhilosophy() {
   return (
-    <Reveal as="section" className="philosophy" aria-labelledby="philosophy-title">
+    <Reveal as="section" className="philosophy" id="philosophy" aria-labelledby="philosophy-title">
       <div className="philosophy__head">
         <span className="label">Engineering philosophy</span>
         <span className="label label--tight philosophy__mark">01 — 03</span>

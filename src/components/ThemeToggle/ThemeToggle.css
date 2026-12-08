@@ -1,46 +1,47 @@
+/* ------------------------------------------------------------------
+   Theme control — a single circular button, echoing the reference's
+   sun/moon disc. Floats in the top-right corner above the content on
+   every breakpoint; it never reserves layout space.
+   ------------------------------------------------------------------ */
+
 .theme-toggle {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  padding: 0.4rem 0.7rem 0.4rem 0.55rem;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
   border: var(--hairline) solid var(--border);
-  border-radius: var(--radius-pill);
-  font-family: var(--font-mono);
-  font-size: var(--fs-label);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--text-secondary);
-  min-height: 2rem;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--background) 78%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: var(--accent);
+  box-shadow: var(--shadow-card);
   transition:
     color var(--dur-fast) var(--ease-out),
     border-color var(--dur-fast) var(--ease-out),
-    background-color var(--dur-fast) var(--ease-out);
+    background-color var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-fast) var(--ease-out);
 }
 
-.theme-toggle:hover,
-.theme-toggle[aria-pressed='true']:hover {
-  color: var(--text-primary);
+.theme-toggle:hover {
+  color: var(--accent-text);
   border-color: var(--border-strong);
-  background: var(--surface);
+  box-shadow: var(--shadow-soft);
 }
 
 .theme-toggle__icon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: var(--accent);
 }
 
 .theme-toggle__icon svg {
-  transition: transform 420ms var(--ease-out);
+  transition: transform 480ms var(--ease-out);
 }
 
 .theme-toggle:hover .theme-toggle__icon svg {
   transform: rotate(-18deg);
-}
-
-.theme-toggle__label {
-  line-height: 1;
 }
 
 /* Circular reveal for the theme change */
@@ -68,15 +69,9 @@
   }
 }
 
-@media (max-width: 720px) {
-  .theme-toggle__label {
-    display: none;
-  }
-
+@media (max-width: 700px) {
   .theme-toggle {
-    padding: 0;
-    width: 2.75rem;
-    height: 2.75rem;
-    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
   }
 }

@@ -8,7 +8,7 @@ html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
   scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--nav-h) + 1.25rem);
+  scroll-padding-top: 1.25rem;
   background-color: var(--page-base);
 }
 
@@ -127,13 +127,25 @@ main:focus {
   );
 }
 
+/* Theme control kept out of the section navigator so the rail only
+   ever contains section links. */
+.theme-dock {
+  position: fixed;
+  top: clamp(0.85rem, 1.6vw, 1.25rem);
+  right: clamp(0.85rem, 1.6vw, 1.25rem);
+  z-index: 80;
+}
+
 /* ---------- Layout primitives ---------- */
 
 .container {
   width: 100%;
   max-width: var(--container);
   margin-inline: auto;
-  padding-inline: var(--gutter);
+  /* On wide screens the extra inset keeps content clear of the fixed
+     left rail. Narrower viewports fall back to the plain gutter so the
+     page is not pushed in more than necessary. */
+  padding-inline: var(--page-inset);
 }
 
 .section {
