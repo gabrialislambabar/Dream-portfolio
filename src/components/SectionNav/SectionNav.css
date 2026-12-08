@@ -71,12 +71,14 @@
   z-index: 1;
   display: flex;
   align-items: center;
+  justify-content: center;
   padding: 0.55rem 0.54rem;
   border-radius: 999px;
   color: var(--nav-text);
   font-family: var(--font-sans);
   font-size: 0.8125rem;
-  letter-spacing: -0.005em;
+  font-weight: 500;
+  letter-spacing: 0.002em;
   line-height: 1.2;
   text-decoration: none;
   white-space: nowrap;
@@ -88,6 +90,7 @@
   text-align: center;
   font-family: var(--font-mono);
   font-size: 0.625rem;
+  font-weight: 600;
   letter-spacing: 0.05em;
   font-variant-numeric: tabular-nums;
   color: inherit;
@@ -132,17 +135,23 @@
   border-radius: 1.6rem;
 }
 
+.section-nav:focus-within .section-nav__link,
+.section-nav[data-open='true'] .section-nav__link {
+  justify-content: flex-start;
+}
+
 .section-nav:focus-within .section-nav__divider,
 .section-nav[data-open='true'] .section-nav__divider {
   width: 0.85rem;
   margin-inline: 0.5rem;
-  opacity: 0.45;
+  opacity: 0.55;
 }
 
 .section-nav:focus-within .section-nav__label,
 .section-nav[data-open='true'] .section-nav__label {
   max-width: 6.5rem;
   opacity: 1;
+  font-weight: 500;
 }
 
 /* Hover expansion is laptop/desktop only: below that the page keeps a
@@ -154,15 +163,20 @@
     border-radius: 1.6rem;
   }
 
+  .section-nav:hover .section-nav__link {
+    justify-content: flex-start;
+  }
+
   .section-nav:hover .section-nav__divider {
     width: 0.85rem;
     margin-inline: 0.5rem;
-    opacity: 0.45;
+    opacity: 0.55;
   }
 
   .section-nav:hover .section-nav__label {
     max-width: 6.5rem;
     opacity: 1;
+    font-weight: 500;
   }
 
   .section-nav__link:hover {

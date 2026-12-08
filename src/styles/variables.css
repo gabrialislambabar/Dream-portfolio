@@ -117,14 +117,14 @@
   /* Giant footer wordmark. */
   --wordmark: #2a2520;
 
-  /* Fixed section navigator (a dark capsule in both themes). */
-  --nav-surface: rgb(30 26 22 / 82%);
-  --nav-border: rgb(201 165 137 / 26%);
-  --nav-text: #cfc6b8;
-  --nav-text-strong: #f7f1e7;
-  --nav-highlight: rgb(201 165 137 / 18%);
-  --nav-highlight-border: rgb(201 165 137 / 34%);
-  --nav-focus: #f2dcc2;
+  /* Fixed section navigator (a warm dark capsule in both themes). */
+  --nav-surface: rgb(34 29 24 / 88%);
+  --nav-border: rgb(201 165 137 / 32%);
+  --nav-text: #ddd4c5;
+  --nav-text-strong: #fdf7ec;
+  --nav-highlight: rgb(214 180 150 / 22%);
+  --nav-highlight-border: rgb(214 180 150 / 40%);
+  --nav-focus: #f7e3c9;
 }
 
 :root[data-theme='dark'] {
@@ -173,13 +173,13 @@
 
   --wordmark: #ded9d1;
 
-  --nav-surface: rgb(18 16 14 / 72%);
-  --nav-border: rgb(201 165 137 / 18%);
-  --nav-text: #b8afa2;
-  --nav-text-strong: #f3eee4;
-  --nav-highlight: rgb(201 165 137 / 12%);
-  --nav-highlight-border: rgb(201 165 137 / 24%);
-  --nav-focus: #e9cbab;
+  --nav-surface: rgb(24 20 17 / 84%);
+  --nav-border: rgb(201 165 137 / 24%);
+  --nav-text: #c8bfb2;
+  --nav-text-strong: #f8f3ea;
+  --nav-highlight: rgb(201 165 137 / 16%);
+  --nav-highlight-border: rgb(201 165 137 / 32%);
+  --nav-focus: #f0d6b8;
 
   --tone-sand-a: #2b2419;
   --tone-sand-b: #1b1712;
