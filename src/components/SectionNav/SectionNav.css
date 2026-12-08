@@ -10,7 +10,7 @@
 
 .section-nav {
   --rail-w: 2.9rem;
-  --panel-w: 11rem;
+  --panel-w: 13rem;
 
   position: fixed;
   top: 50%;
@@ -71,7 +71,7 @@
   z-index: 1;
   display: flex;
   align-items: center;
-  padding: 0.36rem 0.35rem;
+  padding: 0.55rem 0.54rem;
   border-radius: 999px;
   color: var(--nav-text);
   font-family: var(--font-sans);

@@ -16,7 +16,7 @@
    because there the panel opens only on an explicit tap. */
 @media (hover: hover) and (min-width: 1024px) {
   :root {
-    --page-inset: clamp(12.5rem, 17.5vw, 15rem);
+    --page-inset: clamp(7rem, 9vw, 9.5rem);
   }
 }
 
